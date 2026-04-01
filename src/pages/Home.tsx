@@ -77,8 +77,8 @@ export default function Home() {
       {/* ── Hero ────────────────────────────────────── */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden">
         {/* Background blobs */}
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/8 rounded-full blur-3xl -z-10 translate-x-1/3 -translate-y-1/4" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-tertiary/8 rounded-full blur-3xl -z-10 -translate-x-1/3 translate-y-1/4" />
+        <div className="absolute top-0 right-0 w-150 h-150 bg-primary/8 rounded-full blur-3xl -z-10 translate-x-1/3 -translate-y-1/4" />
+        <div className="absolute bottom-0 left-0 w-100 h-100 bg-tertiary/8 rounded-full blur-3xl -z-10 -translate-x-1/3 translate-y-1/4" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -182,7 +182,7 @@ export default function Home() {
             >
               {/* Main image */}
               <div className="relative w-80 xl:w-96">
-                <div className="aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl">
+                <div className="aspect-4/5 rounded-[2.5rem] overflow-hidden shadow-2xl">
                   <img src={aboutMeImg} alt="B Dinesh" className="object-cover w-full h-full" />
                   <div className="absolute inset-0 bg-linear-to-t from-primary/30 via-transparent to-transparent" />
                 </div>
@@ -304,7 +304,7 @@ export default function Home() {
             className="grid grid-cols-2 gap-4"
           >
             {/* Large image */}
-            <div className="col-span-2 aspect-[16/9] rounded-3xl overflow-hidden relative shadow-lg">
+            <div className="col-span-2 aspect-video rounded-3xl overflow-hidden relative shadow-lg">
               <img src={aboutMeImg} alt="B Dinesh working" className="object-cover w-full h-full" />
               <div className="absolute inset-0 bg-linear-to-tr from-primary/30 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 flex gap-2 flex-wrap">
@@ -404,7 +404,7 @@ export default function Home() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="group relative rounded-3xl overflow-hidden"
             >
-              <div className="aspect-[16/10] relative">
+              <div className="aspect-16/10 relative">
                 <img
                   src={project.image}
                   alt={project.title}
@@ -457,7 +457,7 @@ export default function Home() {
         >
           {/* Background */}
           <div className="absolute inset-0 bg-linear-to-br from-primary via-primary to-tertiary" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(255,255,255,0.12),_transparent_60%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(255,255,255,0.12),transparent_60%)]" />
 
           {/* Decorative circles */}
           <div className="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-white/5" />

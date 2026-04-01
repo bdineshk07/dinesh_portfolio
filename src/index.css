@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f8f9fa;
+  --color-primary-fixed-dim: #bdd9e6;
+  --color-surface-container-high: #e3e9ec;
+  --color-secondary: #5d5f61;
+  --color-on-tertiary-container: #415368;
+  --color-tertiary: #4e6176;
+  --color-surface: #f8f9fa;
+  --color-surface-container-highest: #dbe4e7;
+  --color-surface-bright: #f8f9fa;
+  --color-on-primary-container: #3c5561;
+  --color-on-tertiary-fixed: #2f4155;
+  --color-tertiary-fixed: #d1e4fe;
+  --color-secondary-dim: #515355;
+  --color-primary-dim: #3c5662;
+  --color-primary-container: #cbe7f5;
+  --color-inverse-surface: #0c0f10;
+  --color-outline: #737c7f;
+  --color-error: #9f403d;
+  --color-inverse-primary: #ceeaf8;
+  --color-on-primary-fixed-variant: #455f6b;
+  --color-surface-tint: #48626e;
+  --color-tertiary-container: #d1e4fe;
+  --color-on-secondary: #f8f9fb;
+  --color-on-tertiary: #f7f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-primary: #eff9ff;
+  --color-secondary-fixed: #e1e2e4;
+  --color-surface-container-low: #f1f4f6;
+  --color-on-secondary-fixed-variant: #595c5e;
+  --color-secondary-container: #e1e2e4;
+  --color-primary-fixed: #cbe7f5;
+  --color-on-background: #2b3437;
+  --color-tertiary-dim: #435569;
+  --color-surface-dim: #d1dce0;
+  --color-inverse-on-surface: #9b9d9e;
+  --color-on-secondary-container: #4f5254;
+  --color-primary: #48626e;
+  --color-on-tertiary-fixed-variant: #4b5d72;
+  --color-on-surface: #2b3437;
+  --color-secondary-fixed-dim: #d3d4d6;
+  --color-on-surface-variant: #586064;
+  --color-error-container: #fe8983;
+  --color-tertiary-fixed-dim: #c3d6ef;
+  --color-surface-variant: #dbe4e7;
+  --color-error-dim: #4e0309;
+  --color-on-secondary-fixed: #3d4041;
+  --color-on-primary-fixed: #29434e;
+  --color-on-error-container: #752121;
+  --color-outline-variant: #abb3b7;
+  --color-surface-container: #eaeff1;
+  --color-on-error: #fff7f6;
+
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #f8f9fa;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling - Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d0d0;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b0b0b0;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-color: #d0d0d0 transparent;
+  scrollbar-width: thin;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+}

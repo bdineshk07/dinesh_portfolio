@@ -2,11 +2,8 @@
 
 </div>
 
-# Run and deploy your AI Studio app
-
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/6e50cd7b-6ebc-4c6a-afc3-3327c0e15458
 
 ## Run Locally
 

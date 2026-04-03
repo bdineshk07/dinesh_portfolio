@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
-import { ArrowLeft, ArrowUpRight, CheckCircle2, Layout, Smartphone, Users, Zap } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Database, Server, Shield, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import vacationRentalImg from '../images/vacation_rental.jpeg';
 
 export default function CaseStudy() {
   return (
@@ -13,7 +14,7 @@ export default function CaseStudy() {
             <ArrowLeft className="w-5 h-5" />
             Back to Projects
           </Link>
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -22,40 +23,40 @@ export default function CaseStudy() {
             >
               <div className="flex items-center gap-4 mb-6">
                 <span className="px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container text-sm font-medium">
-                  Web Application
+                  Full-Stack Web App
                 </span>
-                <span className="text-sm text-on-surface-variant font-medium">2023</span>
+                <span className="text-sm text-on-surface-variant font-medium">2025</span>
               </div>
-              
+
               <h1 className="text-5xl md:text-7xl font-headline font-extrabold tracking-tight text-on-surface mb-8 leading-tight">
-                Fintech <br />
-                <span className="text-primary">Dashboard</span>
+                Vacation <br />
+                <span className="text-primary">Rental Platform</span>
               </h1>
-              
+
               <p className="text-xl md:text-2xl text-on-surface-variant leading-relaxed mb-12">
-                A comprehensive financial dashboard for enterprise clients to manage their assets and track performance metrics in real-time.
+                A production-ready rental platform with property listing, real-time availability tracking, multi-criteria filtering, and secure JWT authentication — built end-to-end on the MERN stack.
               </p>
-              
+
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                 <div>
                   <p className="text-sm font-bold tracking-widest text-primary uppercase mb-2">Role</p>
-                  <p className="text-on-surface font-medium">Lead Designer</p>
+                  <p className="text-on-surface font-medium">Full-Stack Developer</p>
                 </div>
                 <div>
                   <p className="text-sm font-bold tracking-widest text-primary uppercase mb-2">Timeline</p>
-                  <p className="text-on-surface font-medium">12 Weeks</p>
+                  <p className="text-on-surface font-medium">8 Weeks</p>
                 </div>
                 <div>
                   <p className="text-sm font-bold tracking-widest text-primary uppercase mb-2">Platform</p>
-                  <p className="text-on-surface font-medium">Web / Desktop</p>
+                  <p className="text-on-surface font-medium">Web / Responsive</p>
                 </div>
                 <div>
-                  <p className="text-sm font-bold tracking-widest text-primary uppercase mb-2">Client</p>
-                  <p className="text-on-surface font-medium">Acme Finance</p>
+                  <p className="text-sm font-bold tracking-widest text-primary uppercase mb-2">Stack</p>
+                  <p className="text-on-surface font-medium">MERN</p>
                 </div>
               </div>
             </motion.div>
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -64,10 +65,9 @@ export default function CaseStudy() {
             >
               <div className="aspect-[4/3] rounded-3xl overflow-hidden bg-surface-container-high shadow-2xl border border-outline-variant/20">
                 <img
-                  src="https://picsum.photos/seed/fintech/1200/900"
-                  alt="Fintech Dashboard Preview"
+                  src={vacationRentalImg}
+                  alt="Vacation Rental Platform Preview"
                   className="object-cover w-full h-full"
-                  referrerPolicy="no-referrer"
                 />
               </div>
             </motion.div>
@@ -86,20 +86,18 @@ export default function CaseStudy() {
         >
           <h2 className="text-sm font-bold tracking-widest text-primary uppercase mb-4">The Challenge</h2>
           <h3 className="text-3xl md:text-5xl font-headline font-bold text-on-surface mb-8">
-            Simplifying complex financial data for enterprise users.
+            Building a reliable multi-user rental system from scratch.
           </h3>
           <div className="prose prose-lg prose-slate max-w-none text-on-surface-variant leading-relaxed">
             <p className="mb-6">
-              Acme Finance's legacy system was outdated, slow, and difficult to navigate. Users were spending too much time trying to find critical information, leading to frustration and decreased productivity.
+              The goal was to build a full-featured rental platform where hosts could list properties and guests could search, filter, and book — all in real time, with no double-bookings.
             </p>
-            <p className="mb-6">
-              The main challenges were:
-            </p>
+            <p className="mb-6">Key engineering challenges included:</p>
             <ul className="list-disc pl-6 space-y-4 mb-8">
-              <li>Information overload: Too much data presented without clear hierarchy.</li>
-              <li>Poor navigation: Users struggled to find specific reports and tools.</li>
-              <li>Lack of customization: Dashboards were rigid and couldn't be tailored to individual roles.</li>
-              <li>Performance issues: Slow load times for large datasets.</li>
+              <li>Preventing concurrent booking conflicts across simultaneous users.</li>
+              <li>Multi-criteria property filtering (location, price range, availability) with performant MongoDB queries.</li>
+              <li>Secure role-based access control for host vs. guest vs. admin workflows.</li>
+              <li>Maintaining a responsive, intuitive UI across mobile and desktop.</li>
             </ul>
           </div>
         </motion.div>
@@ -113,42 +111,42 @@ export default function CaseStudy() {
         >
           <h2 className="text-sm font-bold tracking-widest text-primary uppercase mb-4">The Approach</h2>
           <h3 className="text-3xl md:text-5xl font-headline font-bold text-on-surface mb-8">
-            User-centric design driven by research and testing.
+            API-first design with a focus on data integrity.
           </h3>
           <div className="prose prose-lg prose-slate max-w-none text-on-surface-variant leading-relaxed mb-12">
             <p>
-              We started with extensive user research, conducting interviews with 20+ key stakeholders and end-users to understand their workflows, pain points, and goals. This informed our information architecture and initial wireframes.
+              The backend was designed API-first — Express routes were built and tested in Postman before any frontend work began. MongoDB schemas were carefully indexed for the filtering queries that drive the core UX.
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-surface-container p-8 rounded-3xl border border-outline-variant/30">
               <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-6">
-                <Users className="w-6 h-6" />
+                <Shield className="w-6 h-6" />
               </div>
-              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">User Research</h4>
-              <p className="text-on-surface-variant">Conducted contextual inquiries and user interviews to map out current workflows and identify critical pain points.</p>
+              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">JWT Auth & RBAC</h4>
+              <p className="text-on-surface-variant">Implemented access tokens with refresh rotation, and role-based middleware to protect host and admin routes from unauthorized access.</p>
             </div>
             <div className="bg-surface-container p-8 rounded-3xl border border-outline-variant/30">
               <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-6">
-                <Layout className="w-6 h-6" />
+                <Database className="w-6 h-6" />
               </div>
-              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">Wireframing</h4>
-              <p className="text-on-surface-variant">Created low-fidelity wireframes to test new navigation structures and data visualization concepts rapidly.</p>
+              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">MongoDB Schema Design</h4>
+              <p className="text-on-surface-variant">Modeled properties, bookings, and users with compound indexes to support fast filtered queries on location, price, and availability windows.</p>
             </div>
             <div className="bg-surface-container p-8 rounded-3xl border border-outline-variant/30">
               <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-6">
-                <Smartphone className="w-6 h-6" />
+                <Server className="w-6 h-6" />
               </div>
-              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">Prototyping</h4>
-              <p className="text-on-surface-variant">Built interactive prototypes in Figma to validate the new user flows and gather feedback before development.</p>
+              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">REST API Architecture</h4>
+              <p className="text-on-surface-variant">Built a clean Express REST API with proper error handling, input validation, and consistent response structures that the React frontend consumes.</p>
             </div>
             <div className="bg-surface-container p-8 rounded-3xl border border-outline-variant/30">
               <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-6">
                 <Zap className="w-6 h-6" />
               </div>
-              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">Usability Testing</h4>
-              <p className="text-on-surface-variant">Iterated on the designs based on 3 rounds of usability testing with actual enterprise users.</p>
+              <h4 className="text-xl font-headline font-bold text-on-surface mb-4">React State Management</h4>
+              <p className="text-on-surface-variant">Used Context API with useReducer for global auth state, and local state for search filters — keeping the component tree predictable and maintainable.</p>
             </div>
           </div>
         </motion.div>
@@ -162,10 +160,9 @@ export default function CaseStudy() {
           className="relative aspect-video rounded-3xl overflow-hidden bg-surface-container-high shadow-2xl border border-outline-variant/20 -mx-4 sm:-mx-6 lg:-mx-32"
         >
           <img
-            src="https://picsum.photos/seed/dashboard/1600/900"
-            alt="Dashboard Interface Details"
+            src={vacationRentalImg}
+            alt="Vacation Rental Platform Interface"
             className="object-cover w-full h-full"
-            referrerPolicy="no-referrer"
           />
         </motion.div>
 
@@ -178,26 +175,26 @@ export default function CaseStudy() {
         >
           <h2 className="text-sm font-bold tracking-widest text-primary uppercase mb-4">The Impact</h2>
           <h3 className="text-3xl md:text-5xl font-headline font-bold text-on-surface mb-8">
-            Measurable improvements in efficiency and satisfaction.
+            A production-grade platform shipped end-to-end.
           </h3>
           <div className="prose prose-lg prose-slate max-w-none text-on-surface-variant leading-relaxed mb-12">
             <p>
-              The redesigned dashboard was launched to a pilot group of 500 users, resulting in overwhelmingly positive feedback. The new modular architecture allowed users to customize their views, significantly reducing the time spent searching for data.
+              The platform handles concurrent bookings without conflicts, serves filtered property results in under 200ms, and maintains a clean, responsive UI that works across all devices.
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="text-center p-8 bg-primary-container rounded-3xl">
-              <p className="text-5xl font-headline font-bold text-primary mb-4">45%</p>
-              <p className="text-on-primary-container font-medium">Reduction in task completion time</p>
+              <p className="text-5xl font-headline font-bold text-primary mb-4">&lt;200ms</p>
+              <p className="text-on-primary-container font-medium">Filtered search response time</p>
             </div>
             <div className="text-center p-8 bg-primary-container rounded-3xl">
-              <p className="text-5xl font-headline font-bold text-primary mb-4">82%</p>
-              <p className="text-on-primary-container font-medium">Increase in user satisfaction score</p>
+              <p className="text-5xl font-headline font-bold text-primary mb-4">0</p>
+              <p className="text-on-primary-container font-medium">Booking conflicts under concurrent load</p>
             </div>
             <div className="text-center p-8 bg-primary-container rounded-3xl">
-              <p className="text-5xl font-headline font-bold text-primary mb-4">3x</p>
-              <p className="text-on-primary-container font-medium">Faster data loading times</p>
+              <p className="text-5xl font-headline font-bold text-primary mb-4">3</p>
+              <p className="text-on-primary-container font-medium">User roles secured with RBAC</p>
             </div>
           </div>
         </motion.div>
@@ -210,9 +207,9 @@ export default function CaseStudy() {
           transition={{ duration: 0.5 }}
           className="border-t border-outline-variant/30 pt-16"
         >
-          <h3 className="text-2xl font-headline font-bold text-on-surface mb-8">Technologies & Tools Used</h3>
+          <h3 className="text-2xl font-headline font-bold text-on-surface mb-8">Technologies Used</h3>
           <div className="flex flex-wrap gap-4">
-            {['Figma', 'React', 'TypeScript', 'Tailwind CSS', 'D3.js', 'Storybook', 'Jest'].map((tech) => (
+            {['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'REST APIs', 'Postman', 'Git'].map((tech) => (
               <span key={tech} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface font-medium">
                 <CheckCircle2 className="w-5 h-5 text-primary" />
                 {tech}
@@ -226,12 +223,12 @@ export default function CaseStudy() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
         <Link to="/projects" className="group block relative rounded-[3rem] overflow-hidden bg-surface-container-low border border-outline-variant/30 p-12 md:p-24 text-center hover:bg-surface-container transition-colors">
           <div className="relative z-10 max-w-3xl mx-auto">
-            <h2 className="text-sm font-bold tracking-widest text-primary uppercase mb-6">Next Project</h2>
+            <h2 className="text-sm font-bold tracking-widest text-primary uppercase mb-6">Explore More</h2>
             <h3 className="text-4xl md:text-6xl font-headline font-bold text-on-surface mb-8 group-hover:text-primary transition-colors">
-              Health Tracking App
+              View All Projects
             </h3>
             <div className="inline-flex items-center justify-center h-16 px-10 rounded-full bg-primary text-on-primary text-xl font-bold group-hover:scale-105 transition-transform gap-3 shadow-xl">
-              View Case Study
+              Browse Projects
               <ArrowUpRight className="w-6 h-6" />
             </div>
           </div>

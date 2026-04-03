@@ -48,7 +48,7 @@ export default function Layout() {
                 ))}
               </div>
               <a
-                href="#contact"
+                href="mailto:bdineshkrishna07@gmail.com"
                 className="inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary text-sm font-medium hover:bg-primary/90 transition-colors gap-2"
               >
                 Let's Talk
@@ -91,7 +91,7 @@ export default function Layout() {
                   </Link>
                 ))}
                 <a
-                  href="#contact"
+                  href="mailto:bdineshkrishna07@gmail.com"
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="mt-4 inline-flex items-center justify-center h-12 rounded-xl bg-primary text-on-primary text-base font-medium hover:bg-primary/90 transition-colors gap-2"
                 >

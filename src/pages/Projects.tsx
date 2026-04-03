@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ArrowUpRight, Filter } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import vacationRentalImg from '../images/vacation_rental.jpeg';
@@ -16,7 +16,8 @@ const projects = [
     description: 'A full-stack rental platform enabling property listing, booking, and real-time availability tracking with secure JWT auth and multi-criteria property filtering.',
     image: vacationRentalImg,
     tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
-    color: 'bg-blue-100'
+    color: 'bg-blue-100',
+    year: '2025',
   },
   {
     id: 2,
@@ -25,7 +26,8 @@ const projects = [
     description: 'A conversational chatbot using transformer models for context-aware language understanding, with multi-intent classification, NER, and real-time response streaming.',
     image: aiChatbotImg,
     tags: ['Python', 'NLP', 'Hugging Face', 'FastAPI', 'REST APIs'],
-    color: 'bg-purple-100'
+    color: 'bg-purple-100',
+    year: '2025',
   },
   {
     id: 3,
@@ -34,7 +36,8 @@ const projects = [
     description: 'A real-time conferencing platform supporting multi-user video, audio, screen sharing, and chat with JWT auth, room IDs, and WebRTC signaling optimization.',
     image: zoomImg,
     tags: ['Node.js', 'React.js', 'WebRTC', 'Socket.io', 'JWT'],
-    color: 'bg-green-100'
+    color: 'bg-green-100',
+    year: '2024',
   }
 ];
 
@@ -84,10 +87,6 @@ export default function Projects() {
             </button>
           ))}
         </div>
-        <button className="hidden md:flex items-center gap-2 px-4 py-2 text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
-          <Filter className="w-5 h-5" />
-          <span className="font-medium">Filter</span>
-        </button>
       </div>
 
       {/* Projects Grid */}
@@ -117,7 +116,7 @@ export default function Projects() {
               <div className="flex items-center gap-3 mb-3">
                 <span className="text-sm font-bold tracking-widest text-primary uppercase">{project.category}</span>
                 <span className="w-1 h-1 rounded-full bg-outline-variant" />
-                <span className="text-sm text-on-surface-variant">2023</span>
+                <span className="text-sm text-on-surface-variant">{project.year}</span>
               </div>
               
               <Link to={`/case-study`} className="block group-hover:text-primary transition-colors">
@@ -145,14 +144,6 @@ export default function Projects() {
         ))}
       </div>
 
-      {/* Load More */}
-      {filteredProjects.length > 0 && (
-        <div className="mt-20 text-center">
-          <button className="inline-flex items-center justify-center h-14 px-8 rounded-full border-2 border-outline-variant text-on-surface font-medium hover:border-primary hover:text-primary transition-colors cursor-pointer">
-            Load More Projects
-          </button>
-        </div>
-      )}
     </div>
   );
 }
